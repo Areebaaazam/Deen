@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171a25">
+<meta name="description" content="DEEN is a private, browser-local prayer journal for the five daily prayers.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DEEN · A quiet space for daily prayer</title><link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#journal">Skip to journal</a>
+<header><a class="wordmark" href="#"><img src="mark.svg" alt="">DEEN</a><nav aria-label="Primary"><a href="#journal">Prayer journal</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy"><p class="kicker">A PRIVATE PRAYER JOURNAL</p><h1 id="hero-title">A quiet space<br>for <em>daily prayer.</em></h1><p class="intro">Keep a simple record of the five daily prayers, at your own pace. No account, no public streaks, and no pressure to share.</p><a class="primary" href="#journal">Open the journal</a><p class="local">Entries stay in this browser.</p></div>
+<figure class="art" aria-hidden="true">
+<svg viewBox="0 0 530 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="glow"><stop stop-color="#b38954" stop-opacity=".33"/><stop offset="1" stop-color="#b38954" stop-opacity="0"/></radialGradient><linearGradient id="moon" x1="151" y1="139" x2="384" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0ca"/><stop offset=".55" stop-color="#d8aa67"/><stop offset="1" stop-color="#7f562f"/></linearGradient><mask id="crescent"><rect width="530" height="520" fill="black"/><circle cx="269" cy="257" r="107" fill="white"/><circle cx="320" cy="216" r="97" fill="black"/></mask><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#efcb99" opacity=".22"/></pattern></defs>
+<circle cx="266" cy="256" r="258" fill="url(#glow)"/><circle cx="265" cy="257" r="199" fill="url(#dots)"/>
+<path d="M264 17v480M16 257h500" stroke="#d3ad7b" stroke-opacity=".20" stroke-dasharray="4 10"/>
+<circle cx="265" cy="257" r="199" stroke="#d5b286" stroke-opacity=".41"/><circle cx="265" cy="257" r="178" stroke="#d5b286" stroke-opacity=".38" stroke-dasharray="1 10"/><circle cx="265" cy="257" r="147" stroke="#d5b286" stroke-opacity=".32"/>
+<g class="orbit"><circle cx="265" cy="58" r="5" fill="#e7c187"/><circle cx="444" cy="344" r="4" fill="#aa7950"/><circle cx="104" cy="375" r="3" fill="#fff1c7"/></g>
+<g class="moon"><rect width="530" height="520" fill="url(#moon)" mask="url(#crescent)"/><path d="M351 173l4 16 16 4-16 4-4 16-4-16-16-4 16-4z" fill="#fff0c6"/><circle cx="386" cy="231" r="3" fill="#e9c891"/><circle cx="333" cy="130" r="2" fill="#e9c891"/></g>
+<path d="M263 49l-6 10 6 10 6-10zM263 445l-6 10 6 10 6-10z" fill="#d7ab74"/>
+</svg><figcaption>FAJR · DHUHR · ASR · MAGHRIB · ISHA</figcaption></figure>
+</section>
+<section class="journal" id="journal" aria-labelledby="journal-title">
+<div class="section-head"><div><p class="kicker">DAILY PRACTICE</p><h2 id="journal-title">Your prayer journal.</h2></div><span class="chip">Stored on this device</span></div>
+<p class="journal-intro">Choose a day and mark each prayer you want to record. The seven-day view is a personal record, not a score.</p>
+<div class="work"><article class="panel work-log"><div class="panel-head"><div><p class="kicker">CHOOSE A DAY</p><h3 id="day-title">Today</h3></div><div class="calendar-controls"><button id="prior" aria-label="Previous seven days" type="button">‹</button><button id="next" aria-label="Next seven days" type="button">›</button><button class="today" id="today" type="button">Today</button></div></div>
+<div id="week" class="week" aria-label="Seven-day view"></div><div id="prayers" class="prayers" aria-label="Daily prayers"></div><p class="status-note" id="status" role="status"></p></article>
+<aside class="panel aside"><p class="kicker">SEVEN-DAY VIEW</p><h3>See the week.</h3><div id="overview" class="overview" aria-label="Daily prayer entries"></div><p class="muted">No prayer times are calculated. This journal is just for recording what you’ve prayed.</p></aside></div>
+<noscript><p class="muted">Enable JavaScript to record entries. No account is required.</p></noscript>
+</section>
+<section class="about" id="about"><div><p class="kicker">ABOUT DEEN</p><h2>Built for reflection, not comparison.</h2><p>DEEN is a browser prototype for keeping a private record of daily salah. It doesn’t sync between devices or send reminders. Clearing this site’s browser data removes the journal.</p></div><div><p class="kicker">PROJECT DETAILS</p><h3>Simple by design.</h3><p>HTML, CSS, and JavaScript. The journal works without an account, external services, or a background connection.</p><a class="source" href="https://github.com/Areebaaazam/Deen">View project on GitHub</a></div></section>
+</main><footer><span>DEEN</span><span>© 2026 Areeba Azam. All rights reserved for original project materials.</span></footer>
+</body></html>
